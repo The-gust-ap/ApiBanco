@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "NqNHAP8mYo+QnQVtKekvHS4pulVGTzd/TJSQK6dkz4A=",
+  "Source": "api_banco",
+  "BasePath": "_content/api_banco",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
